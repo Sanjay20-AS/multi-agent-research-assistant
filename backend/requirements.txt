@@ -1,0 +1,8 @@
+fastapi[standard]
+fastmcp
+pydantic
+python-dotenv
+google-genai
+httpx
+beautifulsoup4
+reportlab
